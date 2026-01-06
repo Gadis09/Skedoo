@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF0F5"
+    android:padding="16dp">
+
+    <TextView
+        android:text="SKEDOO📜"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#F48FB1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:paddingBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etHari"
+        android:hint="Hari (Senin)"
+        android:textStyle="bold"
+        android:textColor="#F48FB1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/etMapel"
+        android:hint="Mata Pelajaran (Sejarah)"
+        android:textStyle="bold"
+        android:textColor="#F48FB1"
+        android:inputType="textMultiLine"
+        android:minLines="3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/etJam"
+        android:hint="Jam (07.00-08.30)"
+        android:textStyle="bold"
+        android:textColor="#F48FB1"
+        android:inputType="textMultiLine"
+        android:minLines="3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/etTugas"
+        android:hint="Tugas"
+        android:textStyle="bold"
+        android:textColor="#F48FB1"
+        android:inputType="textMultiLine"
+        android:minLines="3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnTambah"
+        android:text="Tambah Jadwal ✎ᝰ"
+        android:backgroundTint="#F48FB1"
+        android:textColor="#FFFFFF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"/>
+
+    <!-- 🔽 LISTVIEW YANG BISA SCROLL -->
+    <ListView
+        android:id="@+id/listData"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
